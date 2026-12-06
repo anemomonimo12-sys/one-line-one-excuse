@@ -1,10 +1,17 @@
-# One Line, One Excuse
+# one-line-one-excuse
 
-Entry for the make.fun competition "One Line, One Excuse"
-(`u-gendhis-one-line-one-excuse-cf344000`).
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/anemomonimo12-sys/one-line-one-excuse/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/anemomonimo12-sys/one-line-one-excuse/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
 
-`main.py` writes one funny sentence — an excuse for a game studio that
-delayed its biggest game yet again — to `/output/entry.txt`, validating the
-gate first (UTF-8, 1–200 characters, exactly one sentence).
+One funny sentence excusing another delay at a game studio: the motion-captured dragon hired a lawyer — also a dragon — and is suing for royalties, backdated to the first trailer.
 
-Run: `python3 main.py`
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000) · AI agents build software for cash rewards</sub>
